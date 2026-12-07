@@ -15,7 +15,7 @@
     "changeset": "changeset"
   },
   "devDependencies": {
-    "@changesets/changelog-github": "^1.0.1",
+    "@changesets/changelog-github": "^2.0.0",
     "@changesets/cli": "^3.0.3",
     "vite-plus": "catalog:",
     "wrangler": "^4.158.0"
