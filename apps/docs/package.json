@@ -5,12 +5,11 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "postinstall": "fumadocs-mdx",
-    "typecheck": "fumadocs-mdx && tsc --noEmit"
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "fumadocs-core": "16.20.4",
-    "fumadocs-mdx": "15.6.6",
+    "fumadocs-mdx": "16.1.2",
     "fumadocs-ui": "16.20.4",
     "next": "16.5.1",
     "react": "^19.3.1",

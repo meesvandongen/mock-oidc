@@ -24,9 +24,6 @@
     "paths": {
       "@/*": [
         "./*"
-      ],
-      "collections/*": [
-        "./.source/*"
       ]
     },
     "allowJs": true
